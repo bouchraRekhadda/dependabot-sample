@@ -5,7 +5,7 @@ updates:
     schedule:
       interval: "daily"
     commit-message:
-      prefix: "[Vulnerability Update]"
+      prefix: "[Auto Update]"
     labels:
       - "dependency:nuget"
     open-pull-requests-limit: 20
